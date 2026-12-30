@@ -7,6 +7,7 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PrologOnBrowser", "PrologOn
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{D611C005-73F2-4200-95E1-DA0B31991B30}"
 	ProjectSection(SolutionItems) = preProject
+		.github\workflows\actions.lock = .github\workflows\actions.lock
 		.github\workflows\gh-pages.yml = .github\workflows\gh-pages.yml
 		LICENSE = LICENSE
 		README.md = README.md
